@@ -156,7 +156,7 @@ window.PRODUCTS=[
 "slug": "wooden-bhaktamabar-stotra",
 "name": "Wooden Bhaktamabar Stotra ji",
 "cat": "Jain & Religious Décor",
-"price": 110,
+"price": 150,
 "mrp": null,
 "unit": "",
 "desc": "Pocket stotra book in Sanskrit with wooden covers, tied with a cord and wooden bead.",
